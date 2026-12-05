@@ -8,6 +8,15 @@
   <a href="https://leetcode.com/u/arav_7782/"><b>LeetCode</b></a>
 </p>
 
+<!-- my contribution graph, eaten by a snake: drawn by .github/workflows/snake.yml every 12 hours -->
+<p align="center">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arav7781/arav7781/output/github-snake-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arav7781/arav7781/output/github-snake.svg">
+    <img alt="My GitHub contributions over the last year, with a snake eating its way through them" src="https://raw.githubusercontent.com/arav7781/arav7781/output/github-snake.svg" width="100%">
+  </picture>
+</p>
+
 ## About
 
 I'm a backend engineer who also ships the front end. Most of my time goes into the middle of a system: the services, the event pipelines between them, and the data they must never get wrong.
