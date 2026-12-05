@@ -8,12 +8,12 @@
   <a href="https://leetcode.com/u/arav_7782/"><b>LeetCode</b></a>
 </p>
 
-<!-- my contribution graph, eaten by a snake: drawn by .github/workflows/snake.yml every 12 hours -->
+<!-- my contribution graph, drawn every hour from what my profile shows by .github/workflows/contributions.yml -->
 <p align="center">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arav7781/arav7781/output/github-snake-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arav7781/arav7781/output/github-snake.svg">
-    <img alt="My GitHub contributions over the last year, with a snake eating its way through them" src="https://raw.githubusercontent.com/arav7781/arav7781/output/github-snake.svg" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/arav7781/arav7781/output/contributions-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/arav7781/arav7781/output/contributions.svg">
+    <img alt="My GitHub contributions over the last year" src="https://raw.githubusercontent.com/arav7781/arav7781/output/contributions.svg" width="100%">
   </picture>
 </p>
 
